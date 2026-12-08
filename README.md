@@ -1,4 +1,4 @@
-python-port-scanner
+python-port-scanner 
 
 Scanner de portas TCP simples, escrito em Python para estudar como funcionam redes, sockets e a varredura de portas. É a mesma ideia por trás do Nmap, em versão mínima e fácil de ler.
 
